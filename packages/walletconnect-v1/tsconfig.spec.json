@@ -1,11 +1,5 @@
 {
-  "extends": "../../tsconfig.json",
-  "compilerOptions": {
-    "outDir": "lib",
-    "noEmit": false,
-    "declaration": true,
-    "declarationMap": true,
-    "sourceMap": true
-  },
-  "include": ["__tests__/"]
+  "extends": "../../tsconfig.spec.json",
+  "include": ["__tests__/"],
+  "exclude": ["src/"]
 }
